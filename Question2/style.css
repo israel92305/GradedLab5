@@ -1,0 +1,6 @@
+#output{
+    position: relative;
+    height: 300px; /*i used 100 so letters dont fall outside of the box */
+    width: 300px; /*we use 300 because of the numbers of random we use */
+    border: 1px solid red;
+}
